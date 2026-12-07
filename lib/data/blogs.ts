@@ -12,8 +12,64 @@ export interface BlogPost {
     listItems?: string[];
   }[];
 }
-
 export const blogs: BlogPost[] = [
+  {
+    "slug": "uk-contractor-job-management",
+    "title": "Choosing Job Management Software for a UK Contracting Business",
+    "metaTitle": "Job Management Software for UK Contractors: A Practical Checklist",
+    "metaDescription": "A practical buying checklist for UK HVAC and engineering contractors: client sites, quotations, job records, invoicing, UK hosting and a useful software demo.",
+    "category": "UK contractor operations",
+    "date": "2026-12-07",
+    "readTime": "4 min read",
+    "content": [
+      {
+        "paragraphs": [
+          "A new system earns its place when it helps the office follow the work. For a UK HVAC, electrical or engineering contractor, that starts with a reliable connection between the customer, the site, the job and the invoice. Before comparing long feature lists, trace one real job through your business."
+        ]
+      },
+      {
+        "heading": "Start with the handovers",
+        "paragraphs": [
+          "Who receives the request? Where are the site details recorded? Who prepares the quotation? What does the office need before it can invoice? Identify where information is retyped, delayed or reconstructed."
+        ],
+        "listItems": [
+          "A customer may have several sites. Check that the software keeps both records distinct and connected.",
+          "A quotation needs the job requirements, labour and materials. Look for a connection to the underlying job.",
+          "Test how the commercial information moves forward into the invoice."
+        ]
+      },
+      {
+        "heading": "Bring your own examples to the demo",
+        "paragraphs": [
+          "Use a recent job, a sample quotation and an invoice with personal information removed. Ask the supplier to follow your process on screen. A demonstration built around your paperwork is more useful than a dashboard that never reaches the awkward parts of the job."
+        ],
+        "listItems": [
+          "Ask what each user can access and how users are removed.",
+          "Check required invoice fields, numbering and payment terms with your accountant.",
+          "Discuss mobile working, documentation, reporting and any integration your business depends on.",
+          "Distinguish a feature available now from configuration work or a future plan."
+        ]
+      },
+      {
+        "heading": "Read the full commercial scope",
+        "paragraphs": [
+          "A starting price is useful when you understand what it includes. Ask for the user allowance, operational limits, billing period, onboarding costs, tax treatment, renewal arrangements and support expectations in writing. Confirm the trial and cancellation process before moving live records."
+        ]
+      },
+      {
+        "heading": "Ask where information can be accessed",
+        "paragraphs": [
+          "A UK server location is one part of the picture. Ask about backups, support access, email providers, subprocessors and the data-processing agreement. If a supplier operates outside the UK, clarify processing locations and transfer arrangements before onboarding. Hosting alone is not a compliance certification."
+        ]
+      },
+      {
+        "heading": "Choose a clear first step",
+        "paragraphs": [
+          "Start with a test of your workflow, an agreed scope and a way to leave. Ovelah connects client, site, job, quotation and invoice records and welcomes demos with UK contractors. Bring your current process and we will discuss where the product fits, what needs further work and what the written quote should cover."
+        ]
+      }
+    ]
+  },
   {
     slug: "engineering-maintenance-software",
     title: "How Engineering and Maintenance Companies Stop Losing Money Between the Job and the Invoice",
@@ -86,7 +142,7 @@ export const blogs: BlogPost[] = [
         heading: "Three problems that show up in every growing contractor",
         listItems: [
           "Equipment history is invisible. If a technician can't see what is installed at a site, the first visit is spent finding out. That costs time and credibility.",
-          "Quotes are slow and inconsistent. Installations need accurate labor and parts estimates. Quotes built from scratch each time are slower to send and easier to get wrong, and a slow quote often loses the job.",
+          "Quotes are slow and inconsistent. Installations need accurate labour and parts estimates. Quotes built from scratch each time are slower to send and easier to get wrong, and a slow quote often loses the job.",
           "Recurring inspections slip. Preventive maintenance is steady income, but only if it is scheduled and followed up."
         ]
       },
@@ -98,7 +154,7 @@ export const blogs: BlogPost[] = [
         listItems: [
           "Asset tracking linked to each client location",
           "Recurring inspection schedules so no contract visit is forgotten",
-          "Quotations generated against the job, with labor and parts accounted for before the client approves",
+          "Quotations generated against the job, with labour and parts accounted for before the client approves",
           "Invoices and balances in the same system, so billing doesn't depend on memory"
         ]
       },
@@ -126,7 +182,7 @@ export const blogs: BlogPost[] = [
     slug: "facility-management-software",
     title: "Facility Management: Getting the Right Team to the Right Wing with the Right Materials",
     metaTitle: "Facility Management Software for Multi-Building Campuses",
-    metaDescription: "How facility teams centralize requests, organize work by location, and send the right people with the right materials, without the back-and-forth.",
+    metaDescription: "How facility teams centralise requests, organise work by location, and send the right people with the right materials, without the back-and-forth.",
     category: "Facility Management",
     date: "2026-10-04",
     readTime: "3 min read",
@@ -164,7 +220,7 @@ export const blogs: BlogPost[] = [
       {
         heading: "The business case",
         paragraphs: [
-          "Fewer repeat trips, faster response, and a documented history of every site. For organizations managing facilities on contract, that history also supports renewals, because you can show the client exactly what was delivered.",
+          "Fewer repeat trips, faster response, and a documented history of every site. For organisations managing facilities on contract, that history also supports renewals, because you can show the client exactly what was delivered.",
           "Ovelah manages clients, locations and jobs together, so facility teams work from one clear picture instead of many partial ones."
         ]
       }
@@ -173,22 +229,22 @@ export const blogs: BlogPost[] = [
   {
     slug: "construction-contracting-software",
     title: "Construction Profitability Is Won or Lost in the Paperwork",
-    metaTitle: "Construction Software: Control Costs, Labor and Invoicing",
-    metaDescription: "Keep project expenses, labor and phased invoicing connected to each job site, so your projects stay profitable from quote to final payment.",
+    metaTitle: "Construction Software: Control Costs, Labour and Invoicing",
+    metaDescription: "Keep project expenses, labour and phased invoicing connected to each job site, so your projects stay profitable from quote to final payment.",
     category: "Construction & Contracting",
     date: "2026-10-04",
     readTime: "3 min read",
     content: [
       {
         paragraphs: [
-          "Most construction companies know their big numbers: contract value, project length, headline cost. The danger sits in the small ones: an unlogged expense, a labor week nobody tallied, a phase invoice sent late. They add up, and by the time the project closes, the margin is gone."
+          "Most construction companies know their big numbers: contract value, project length, headline cost. The danger sits in the small ones: an unlogged expense, a labour week nobody tallied, a phase invoice sent late. They add up, and by the time the project closes, the margin is gone."
         ]
       },
       {
         heading: "Why projects lose money quietly",
         listItems: [
           "Expenses are recorded after the fact, if at all",
-          "Labor isn't tied to a specific job site, so true cost is a guess",
+          "Labour isn't tied to a specific job site, so true cost is a guess",
           "Phased invoicing is delayed, which strains cash flow",
           "The original quote and actual spend never meet in one place"
         ]
@@ -196,7 +252,7 @@ export const blogs: BlogPost[] = [
       {
         heading: "Keep everything attached to the job",
         paragraphs: [
-          "The principle is simple: every cost and every invoice belongs to a specific job and site. When expenses, labor and invoicing share one record, you can compare what you quoted against what you are spending while the project is still running, not after it ends."
+          "The principle is simple: every cost and every invoice belongs to a specific job and site. When expenses, labour and invoicing share one record, you can compare what you quoted against what you are spending while the project is still running, not after it ends."
         ]
       },
       {
@@ -213,13 +269,12 @@ export const blogs: BlogPost[] = [
         heading: "Practical, not complicated",
         paragraphs: [
           "Construction firms often avoid software because enterprise systems feel heavy. The better approach is a focused tool that covers the essentials: clients, sites, jobs, quotations, expenses and invoices, and does them reliably.",
-          "Ovelah connects project expenses, labor tracking and phased invoicing to each job site, so profitability is something you can see, not something you find out later."
+          "Ovelah connects clients, sites, jobs, quotations, expenses and invoices. Discuss specialist construction billing and reporting requirements with us before choosing a system."
         ]
       }
     ]
   }
 ];
-
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogs.find((blog) => blog.slug === slug);
 }

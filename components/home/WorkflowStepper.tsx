@@ -1,110 +1,38 @@
 "use client";
-
-import { useState } from "react";
-import Image from "next/image";
-
+import { useRef, useState } from "react";
+import { ProductScreenshot } from "@/components/ui/Marketing";
 const steps = [
-  { id: "client", title: "Client", desc: "A job inherits its client.", img: "/dash-hero.png" },
-  { id: "location", title: "Location", desc: "A job inherits its location.", img: "/ui-locations.png" },
-  { id: "job", title: "Job", desc: "Tracked from request to completion.", img: "/ui-jobs.png" },
-  { id: "quotation", title: "Quotation", desc: "A quotation is built from the job.", img: "/ui-quotes_1.png" },
-  { id: "work", title: "Work", desc: "Field teams execute the requirements.", img: "/dash-hero.png" },
-  { id: "invoice", title: "Invoice", desc: "An invoice follows the completed work. Nothing is typed twice.", img: "/ui-quotes_2.png" },
+  { id: "clients", title: "Clients", desc: "Start with the customer relationship.", detail: "Keep company and contact records together, so the office has a consistent starting point for every job.", img: "/ui-clients.png" },
+  { id: "sites", title: "Sites", desc: "Give every job the right location.", detail: "Connect the client to each service location and keep site information with the work it belongs to.", img: "/ui-locations.png" },
+  { id: "jobs", title: "Jobs", desc: "Keep the requirements in one record.", detail: "Record the work to be done and follow the job from the original request towards completion.", img: "/ui-jobs.png" },
+  { id: "quotations", title: "Quotations", desc: "Build the quotation around the job.", detail: "Bring labour and materials into the estimate without losing the site and customer context.", img: "/ui-quotes_1.png" },
+  { id: "invoices", title: "Invoices", desc: "Keep completed work connected to billing.", detail: "Move the commercial details into an invoice and keep sight of the outstanding balance.", img: "/ui-invoice.png" },
 ];
-
 export default function WorkflowStepper() {
-  const [activeStep, setActiveStep] = useState(0);
-
-  return (
-    <div className="w-full">
-      {/* Desktop View: Horizontal Tabs */}
-      <div className="hidden md:block">
-        <div 
-          role="tablist" 
-          aria-label="Operational Workflow"
-          className="flex justify-between border-b border-[#e7e7e4] mb-8"
-        >
-          {steps.map((step, idx) => (
-            <button
-              key={step.id}
-              role="tab"
-              aria-selected={activeStep === idx}
-              aria-controls={`panel-${step.id}`}
-              id={`tab-${step.id}`}
-              onClick={() => setActiveStep(idx)}
-              className={`pb-4 text-sm font-semibold tracking-wider uppercase transition-colors outline-none focus-visible:ring-2 focus-visible:ring-[#0b1f3a] focus-visible:ring-offset-4 min-h-[44px] ${
-                activeStep === idx 
-                  ? "text-[#0b1f3a] border-b-2 border-[#0b1f3a]" 
-                  : "text-[#6b6b6b] hover:text-[#0a0a0a]"
-              }`}
-            >
-              {idx + 1}. {step.title}
-            </button>
-          ))}
-        </div>
-        
-        <div 
-          id={`panel-${steps[activeStep].id}`}
-          role="tabpanel"
-          aria-labelledby={`tab-${steps[activeStep].id}`}
-          className="animate-in fade-in slide-in-from-bottom-2 duration-500"
-        >
-          <p className="text-xl text-[#0a0a0a] font-medium mb-8 text-center">
-            {steps[activeStep].desc}
-          </p>
-          <div className="relative aspect-video w-full max-w-4xl mx-auto rounded-xl border border-[#e7e7e4] bg-[#f7f7f5] overflow-hidden shadow-lg">
-            <div className="flex items-center gap-2 border-b border-[#e7e7e4] bg-[#fcfcfb] px-4 py-3">
-              <div className="h-2.5 w-2.5 rounded-full bg-[#e7e7e4]" />
-              <div className="h-2.5 w-2.5 rounded-full bg-[#e7e7e4]" />
-              <div className="h-2.5 w-2.5 rounded-full bg-[#e7e7e4]" />
-            </div>
-            <div className="relative w-full h-[calc(100%-41px)]">
-              <Image 
-                src={steps[activeStep].img} 
-                alt={`Ovelah ${steps[activeStep].title} interface`}
-                fill 
-                sizes="(max-width: 1200px) 100vw, 1000px"
-                className="object-cover object-top"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
+  const [active, setActive] = useState(0);
+  const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const step = steps[active];
+  return <div className="workflow-widget">
+    <div role="tablist" aria-label="Explore the Ovelah workflow" className="workflow-tabs">{steps.map((item, index) => <button key={item.id} ref={node => { tabs.current[index] = node; }} type="button" role="tab" id={`workflow-tab-${item.id}`} aria-selected={active === index} aria-controls={`workflow-panel-${item.id}`} tabIndex={active === index ? 0 : -1} onClick={() => setActive(index)} onKeyDown={event => {
+      let next = active;
+      if (event.key === "ArrowRight")
+        next = (active + 1) % steps.length;
+      else if (event.key === "ArrowLeft")
+        next = (active - 1 + steps.length) % steps.length;
+      else if (event.key === "Home")
+        next = 0;
+      else if (event.key === "End")
+        next = steps.length - 1;
+      else
+        return;
+      event.preventDefault();
+      setActive(next);
+      tabs.current[next]?.focus();
+    }}>{item.title}</button>)}</div>{steps.map((item, index) => <div key={item.id} id={`workflow-panel-${item.id}`} role="tabpanel" aria-labelledby={`workflow-tab-${item.id}`} tabIndex={0} hidden={active !== index}>{active === index && <>
+      <div className="workflow-description">
+        <h3>{step.desc}</h3>
+        <p>{step.detail}</p>
       </div>
-
-      {/* Mobile View: Vertical Accordion */}
-      <div className="flex flex-col gap-4 md:hidden">
-        {steps.map((step, idx) => {
-          const isActive = activeStep === idx;
-          return (
-            <div key={step.id} className="border border-[#e7e7e4] rounded-xl overflow-hidden bg-white">
-              <button
-                onClick={() => setActiveStep(isActive ? -1 : idx)}
-                aria-expanded={isActive}
-                className="w-full flex items-center justify-between p-5 text-left font-semibold text-[#0a0a0a] min-h-[44px] outline-none focus-visible:bg-[#f7f7f5]"
-              >
-                <span>{idx + 1}. {step.title}</span>
-                <svg className={`w-5 h-5 transition-transform ${isActive ? "rotate-180" : ""}`} fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
-              </button>
-              {isActive && (
-                <div className="p-5 pt-0 animate-in fade-in duration-300">
-                  <p className="text-[#6b6b6b] mb-6">{step.desc}</p>
-                  <div className="relative aspect-video w-full rounded-lg border border-[#e7e7e4] overflow-hidden bg-[#f7f7f5]">
-                    <Image 
-                      src={step.img} 
-                      alt={`Ovelah ${step.title} interface`}
-                      fill 
-                      sizes="100vw"
-                      className="object-cover object-top"
-                      loading="lazy"
-                    />
-                  </div>
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
-    </div>
-  );
+      <ProductScreenshot src={step.img} alt={`Ovelah ${step.title.toLowerCase()} screen`} />
+    </>}</div>)}</div>;
 }

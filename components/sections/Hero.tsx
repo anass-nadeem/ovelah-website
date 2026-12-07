@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Container from "../ui/Container";
 
 export default function Hero() {
@@ -76,8 +77,8 @@ export default function Hero() {
 
           {/* Dashboard Image */}
           <div className="bg-[#f7f7f5]">
-            <img
-              src="/dashboard.png" 
+            <Image
+              src="/dashboard.png" width={1440} height={900}
               alt="Ovelah dashboard showing jobs, quotations and invoices"
               className="block h-auto w-full"
             />

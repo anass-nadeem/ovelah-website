@@ -1,363 +1,104 @@
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import Container from "@/components/ui/Container";
+import LegalPage from "@/components/layout/LegalPage";
 import { constructMetadata } from "@/lib/seo";
-
-export const metadata = constructMetadata({
-  title: "Privacy Policy | Ovelah",
-  description: "Learn how Ovelah protects your business data, client records, and operational information. Read our B2B privacy policy.",
-  url: "https://ovelah.com/privacy",
-});
-
-export default function PrivacyPolicyPage() {
-  return (
-    <>
-      <Navbar />
-      
-      <main className="bg-[#fcfcfb] pb-24 pt-32 md:pb-32 md:pt-40">
-        <Container>
-          <div className="mx-auto max-w-3xl prose prose-slate prose-lg text-[#6b6b6b]">
-            <h1 className="mb-8 text-4xl font-semibold tracking-tight text-[#0a0a0a] md:text-5xl">
-              Privacy Policy
-            </h1>
-            
-            <p className="text-sm font-semibold uppercase tracking-wider text-[#0a0a0a]">
-              Effective date: [15 July, 2026] | Last Updated: [05 October, 2026]
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">1. Introduction and Scope</h2>
-            <p>
-              Ovelah ("Ovelah", "we", "us", "our") provides business operations software that helps companies manage clients, locations, jobs, quotations, invoices, expenses, assets and reporting. This Privacy Policy explains how we collect, use, store, share and protect information when you:
-            </p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>visit our website at ovelah.com ("Website");</li>
-              <li>request a demo, contact us, or start a free trial; and</li>
-              <li>use the Ovelah software, including the Ovelah platform ("Services").</li>
-            </ul>
-            <p>
-              By using the Website or the Services, you acknowledge that you have read this Policy. If you do not agree with it, please do not use them.
-            </p>
-            <p>
-              This Policy applies to information about our visitors, prospects, and customer account holders and their authorized users. It does not cover information held by third-party websites we may link to.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">2. Who We Are and Our Role</h2>
-            <p>
-              Ovelah<br />
-              Islamabad, Pakistan<br />
-              Operated by [MUHAMMAD ANAS NADEEM]. <br />
-              Email: <a href="mailto:contact@ovelah.com" className="text-blue-600 transition-colors hover:text-blue-800 hover:underline">contact@ovelah.com</a>
-            </p>
-            <p>We act in two different roles, depending on the data involved:</p>
-            <ol className="list-[lower-alpha] space-y-2 pl-6">
-              <li><strong>As a data controller</strong>, for information about our own website visitors, prospects, customer account holders and billing contacts. We decide why and how this information is used.</li>
-              <li><strong>As a data processor (service provider)</strong>, for the business data our customers store in the Services, such as their own clients' names, addresses, job details, quotations and invoices ("Customer Content"). Our customer decides what is stored and why. We process Customer Content only to provide the Services, following the customer's instructions and our agreement with them.</li>
-            </ol>
-            <p>
-              If you are a client of one of our customers, that business is responsible for how your information is collected and used. Please contact them directly for requests about your data.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">3. Information We Collect</h2>
-            
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">3.1 Information you give us directly</h3>
-            <ul className="list-disc space-y-2 pl-6">
-              <li><strong>Account and profile information:</strong> name, work email address, phone number, company name, job title, role, and login credentials.</li>
-              <li><strong>Demo, contact and trial requests:</strong> the details you enter in our forms and anything you write in your message.</li>
-              <li><strong>Billing information:</strong> billing name, billing address, tax or registration numbers, subscription plan, and payment status. No payment card details are required to start a free trial. Paid subscriptions are arranged with us directly. If a payment processor is introduced later, we will update this Policy.</li>
-              <li><strong>Communications:</strong> emails, support requests, feedback and survey responses you send us.</li>
-            </ul>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">3.2 Customer Content</h3>
-            <p>
-              Customer Content is information that customers and their authorized users enter into the Services. Depending on how the customer uses Ovelah, it may include:
-            </p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>client and contact records (names, phone numbers, email addresses);</li>
-              <li>site and location details, including addresses and map coordinates;</li>
-              <li>jobs, work notes, schedules and technical documentation;</li>
-              <li>quotations, invoices, balances, expenses and asset records;</li>
-              <li>uploaded files or attachments, if you use that feature.</li>
-            </ul>
-            <p>Customer Content is stored in encrypted form. See Section 4.</p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">3.3 Information collected automatically</h3>
-            <p>
-              When you use the Website or the Services, our systems and our infrastructure provider may automatically record limited technical data, such as:
-            </p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>IP address and approximate location derived from it;</li>
-              <li>browser type, device type and operating system;</li>
-              <li>pages visited, referring page, and date and time of requests;</li>
-              <li>security and error logs, and diagnostic information.</li>
-            </ul>
-            <p>We use this to keep the Services secure, diagnose problems and understand basic usage.</p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">3.4 Cookies and similar technologies</h3>
-            <p>
-              At the time of this Policy, our Website does not use cookies for advertising, analytics or tracking. If that changes, we will update this Policy and, where required by law, ask for your consent first. See Section 9.
-            </p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">3.5 Information we do not intentionally collect</h3>
-            <p>
-              We do not ask for sensitive personal data such as health information, biometric data, political or religious beliefs, or national identity numbers. Please do not enter this kind of information into the Services unless it is genuinely necessary for your business and lawful for you to do so. We do not knowingly collect information from anyone under 18 (see Section 14).
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">4. Encryption of Customer Content</h2>
-            <p>
-              We designed the Services so that Customer Content is stored in encrypted form, and Ovelah staff cannot read it in the ordinary course of providing the Services.
-            </p>
-            <p>To be transparent about what this means and where its limits are:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li><strong>What is protected:</strong> the content of your business records (Section 3.2) is encrypted before it is stored.</li>
-              <li><strong>What is not covered:</strong> certain operational data must remain readable by our systems for the Services to work, such as account email addresses, subscription and billing status, and technical logs. This data is handled under the rest of this Policy.</li>
-              <li><strong>Access:</strong> we do not access Customer Content except where (i) the customer gives us explicit permission to troubleshoot an issue, (ii) it is strictly required to maintain the security or integrity of the Services, or (iii) we are legally compelled to do so. Because of the encryption design, we may be technically unable to provide readable Customer Content even if asked.</li>
-              <li><strong>Lost access:</strong> if encryption credentials or keys controlled by a customer are lost, Ovelah may be unable to recover the data.</li>
-            </ul>
-            <p>No system is completely secure, and we cannot promise absolute security, but we take the protection of Customer Content seriously.</p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">5. How We Use Information</h2>
-            <p>We use information for the following purposes:</p>
-            
-            <div className="overflow-x-auto mt-6 mb-6">
-              <table className="min-w-full text-left text-sm border-collapse border border-[#e7e7e4]">
-                <thead className="bg-[#f7f7f5]">
-                  <tr>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Purpose</th>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Examples</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#e7e7e4]">
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Provide the Services</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Create and manage accounts, host and process Customer Content, enable features</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Onboarding and support</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Run demos and trials, respond to questions, troubleshoot</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Billing</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Manage subscriptions, invoices, refunds and taxes</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Security and fraud prevention</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Detect abuse, protect accounts, investigate incidents</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Improve the Services</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Fix bugs, plan features, analyze aggregated, non-content usage</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Communications</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Service notices, security alerts, policy updates, and (where permitted) product updates</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Legal compliance</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Meet legal, tax and regulatory duties, and respond to lawful requests</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p>
-              We do not sell personal information. We do not use Customer Content for advertising, and we do not use it to train AI models.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">6. Legal Bases for Processing</h2>
-            <p>Where applicable data protection laws require a legal basis (for example, the GDPR or UK GDPR for users in those regions), we rely on:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li><strong>Contract:</strong> processing needed to deliver the Services you signed up for;</li>
-              <li><strong>Legitimate interests:</strong> securing and improving the Services, preventing fraud, and communicating with business contacts, balanced against your rights;</li>
-              <li><strong>Legal obligation:</strong> compliance with tax, accounting and other laws; and</li>
-              <li><strong>Consent:</strong> where required, for example optional marketing or non-essential cookies, which you can withdraw at any time.</li>
-            </ul>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">7. How We Share Information</h2>
-            <p>We share information only as described below.</p>
-            
-            <h3 className="mb-2 mt-6 text-xl font-semibold text-[#0a0a0a]">7.1 Service providers (sub-processors)</h3>
-            <p>We use trusted third parties to operate the Services. They may process data only on our instructions and under confidentiality and security obligations.</p>
-            
-            <div className="overflow-x-auto mt-4 mb-4">
-              <table className="min-w-full text-left text-sm border-collapse border border-[#e7e7e4]">
-                <thead className="bg-[#f7f7f5]">
-                  <tr>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Provider</th>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Purpose</th>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Data involved</th>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Location</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#e7e7e4]">
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Cloudflare, Inc.</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Hosting, content delivery, network security, data storage</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Encrypted Customer Content, account data, technical logs</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Japan (Asia region)</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            
-            <p>
-              Cloudflare is currently the only third-party platform that hosts or processes our data. We do not currently use separate providers for analytics, advertising, payment processing or error tracking. If we add a provider in the future, we will add it to this list and notify customers of material changes. [NOTE: Emails you send to contact@ovelah.com are also handled by whichever email service hosts that mailbox. ADD IT HERE IF IT IS A THIRD PARTY.]
-            </p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">7.2 Legal and safety reasons</h3>
-            <p>
-              We may disclose information if we believe in good faith that it is required by law, court order or government request, or necessary to protect the rights, property or safety of Ovelah, our customers or others. Where we receive such a request for Customer Content, we will, where lawful, direct the requester to the relevant customer, and note that readable access may not be technically possible (Section 4).
-            </p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">7.3 Business transfers</h3>
-            <p>
-              If Ovelah is involved in a merger, acquisition, financing or sale of assets, information may be transferred as part of that transaction. We will give notice before personal information becomes subject to a materially different privacy policy.
-            </p>
-
-            <h3 className="mb-2 mt-8 text-xl font-semibold text-[#0a0a0a]">7.4 With your consent</h3>
-            <p>We may share information for other purposes when you ask us to or give consent.</p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">8. Data Hosting and International Transfers</h2>
-            <p>
-              Our data is hosted on Cloudflare infrastructure in Japan, within the Asia region. We chose an Asian hosting region to serve our customers in Pakistan and the wider region with good performance.
-            </p>
-            <p>
-              Ovelah is based in Pakistan, and our customers may be located in Pakistan or in other countries. This means your information may be transferred to, stored in, and accessed from countries other than your own, including Pakistan and Japan, which may have different data protection laws than your country.
-            </p>
-            <p>
-              Where required by law, we use appropriate safeguards for international transfers, such as contractual protections with our providers.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">9. Cookies and Similar Technologies</h2>
-            <p>
-              Our Website currently does not set cookies for analytics, advertising or tracking. Our infrastructure provider may use security-related or technically necessary mechanisms (such as those used to protect against attacks), and the Services may use strictly necessary browser storage to keep you signed in.
-            </p>
-            <p>
-              If we introduce analytics or other non-essential cookies, we will update this Policy and, where legally required, request your consent through a clear banner before setting them.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">10. Data Retention and Deletion</h2>
-            
-            <div className="overflow-x-auto mt-6 mb-6">
-              <table className="min-w-full text-left text-sm border-collapse border border-[#e7e7e4]">
-                <thead className="bg-[#f7f7f5]">
-                  <tr>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">Data</th>
-                    <th className="border border-[#e7e7e4] px-4 py-2 font-semibold text-[#0a0a0a]">How long we keep it</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#e7e7e4]">
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Customer Content</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">While the account is active. After cancellation or termination, it remains stored but locked and inaccessible for 30 days, giving the customer time to reactivate or request export. After that, it is permanently deleted.</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Account and billing records</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">While the account is active and afterward for as long as needed for tax, accounting and legal requirements</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Demo and contact requests</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">For as long as needed to respond to your enquiry, unless you become a customer</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Security and technical logs</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">For a limited period needed for security and troubleshooting</td>
-                  </tr>
-                  <tr>
-                    <td className="border border-[#e7e7e4] px-4 py-2 font-medium text-[#0a0a0a]">Backups</td>
-                    <td className="border border-[#e7e7e4] px-4 py-2">Deleted copies may persist in backups until they are overwritten in our normal backup rotation</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <p>
-              Free trial accounts that are not converted to a paid plan are handled in the same way as cancelled accounts. We may keep anonymized or aggregated information that can no longer identify a person.
-            </p>
-            <p>
-              If a customer needs an export of their data, they should ask us before the 30-day period ends.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">11. Security</h2>
-            <p>We use technical and organizational measures designed to protect information, including:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>encryption of Customer Content at rest, and encryption of data in transit using TLS;</li>
-              <li>access controls and the principle of least privilege for our team;</li>
-              <li>infrastructure-level protections provided by Cloudflare;</li>
-              <li>monitoring for suspicious activity; and</li>
-              <li>confidentiality commitments from our personnel and providers.</li>
-            </ul>
-            <p>
-              You also play a part: keep your password and any encryption credentials confidential, use strong unique passwords, and tell us immediately if you suspect unauthorized access.
-            </p>
-            <p>
-              <strong>Data breaches:</strong> If we become aware of a breach affecting personal information, we will investigate promptly, take steps to contain it, and notify affected customers and, where legally required, authorities, without undue delay.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">12. Your Rights and Choices</h2>
-            <p>Depending on where you live and the law that applies, you may have the right to:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>Access the personal information we hold about you;</li>
-              <li>Correct inaccurate or incomplete information;</li>
-              <li>Delete your information, subject to legal retention duties;</li>
-              <li>Restrict or object to certain processing;</li>
-              <li>Data portability, meaning receive your data in a usable format;</li>
-              <li>Withdraw consent where processing is based on consent; and</li>
-              <li>Complain to a data protection authority in your country.</li>
-            </ul>
-            <p>
-              <strong>How to exercise them:</strong> email contact@ovelah.com with the subject "Privacy Request". We may need to verify your identity. We aim to respond within 30 days, and will let you know if we need more time. We will not charge a fee unless requests are clearly excessive or repetitive.
-            </p>
-            <p>
-              <strong>Customer Content:</strong> if your request concerns information that a customer of ours stored about you, we will redirect you to that customer, because they control that data.
-            </p>
-            <p>
-              <strong>Marketing:</strong> you can unsubscribe from marketing emails at any time using the link in the message or by contacting us. We will still send essential service notices.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">13. Customer Responsibilities for Customer Content</h2>
-            <p>Customers that use the Services to store information about their own clients and staff are responsible for:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>having a lawful basis and any required consents or notices to collect and use that information;</li>
-              <li>ensuring it is accurate and used lawfully; and</li>
-              <li>responding to requests from the people whose data they hold.</li>
-            </ul>
-            <p>
-              Our Terms of Service describe these responsibilities in more detail. Customers that need a data processing agreement can request one at contact@ovelah.com.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">14. Children's Privacy</h2>
-            <p>
-              The Website and Services are for businesses and are intended for people 18 years of age or older. We do not knowingly collect personal information from anyone under 18. If you believe a minor has provided us with information, contact us and we will delete it.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">15. Third-Party Links</h2>
-            <p>
-              The Website may link to other sites, including social platforms. We do not control them and are not responsible for their privacy practices. Please read their policies.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">16. Changes to This Policy</h2>
-            <p>
-              We may update this Policy from time to time. We will post the new version here with a new "Last updated" date. For material changes, we will give notice, for example by email to account holders or a notice on the Website, before the change takes effect where practicable. Continued use after the effective date means you accept the updated Policy.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">17. Governing Law</h2>
-            <p>
-              This Policy is governed by the laws of Pakistan, without limiting any mandatory data protection rights you have under the laws of your own country.
-            </p>
-
-            <h2 className="mb-4 mt-12 text-2xl font-semibold text-[#0a0a0a]">18. Contact Us</h2>
-            <p>
-              Ovelah<br />
-              Islamabad, Pakistan<br />
-              Email: <a href="mailto:contact@ovelah.com" className="text-blue-600 transition-colors hover:text-blue-800 hover:underline">contact@ovelah.com</a><br/>
-              Email: <a href="mailto:contact@ovelah.com" className="text-blue-600 transition-colors hover:text-blue-800 hover:underline">anasnadeem@ovelah.com</a>
-            </p>
-            <p>For privacy questions, requests or complaints, write to the email above with the subject line "Privacy".</p>
-
-          </div>
-        </Container>
-      </main>
-      
-      <Footer />
-    </>
-  );
+import { site } from "@/lib/site";
+export const metadata = constructMetadata({ title: "Privacy Notice | Website, Enquiries & Business Contacts | Ovelah", description: "How Ovelah handles website enquiries, business contacts and customer information, including providers, UK hosting, overseas access and your privacy rights.", url: "https://ovelah.com/privacy" });
+export default function PrivacyPage() {
+  return <LegalPage path="/privacy" title="Privacy notice" description="How we use personal information, who helps us process it, and the choices available to you.">
+    <h2>Who we are</h2>
+    <p>Ovelah operates from {site.location}. For privacy questions, requests or objections, email <a href={`mailto:${site.email}?subject=Privacy%20request`}>{site.email}</a>.{site.postalAddress ? ` Our business correspondence address is ${site.postalAddress}.` : ""}</p>
+    {site.ukRepresentative && <p>UK representative: {site.ukRepresentative.name}, {site.ukRepresentative.address}. Email: <a href={`mailto:${site.ukRepresentative.email}`}>{site.ukRepresentative.email}</a>.</p>}
+    <p>We are the controller for website enquiries, our business contacts, account administration and billing information. If a business uses the Ovelah product to manage its own customers or staff, that business is normally the controller of those records and Ovelah acts as its processor under the agreed service and data-processing terms.</p>
+    <h2>What we collect and where it comes from</h2>
+    <ul>
+      <li>Information you supply in an enquiry: name, work email, business name, message and any optional team or user details.</li>
+      <li>Correspondence, demo arrangements, account administration and agreed commercial details.</li>
+      <li>Limited technical information handled by hosting infrastructure, such as IP addresses, browser information, request times and security or error events.</li>
+      <li>Campaign identifiers included in an enquiry URL, such as a campaign name or source. We do not store these in tracking cookies.</li>
+    </ul>
+    <p>If we research a relevant business contact for outreach, the information may come from that business’s website, publicly available company information or a professional directory. It may include the person’s work name, role, employer and business contact details. We identify the relevant source in our first contact or provide it on request. Public availability does not remove privacy rights.</p>
+    <h2>Why we use it</h2>
+    <div className="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Purpose</th>
+            <th>Basis where UK GDPR applies</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Respond to enquiries and arrange a demo</td>
+            <td>Our legitimate interest in responding to business enquiries; steps before a contract where you are the prospective contracting individual.</td>
+          </tr>
+          <tr>
+            <td>Provide an agreed subscription</td>
+            <td>Contract for an individual customer; legitimate interests for contact people acting for a business. Customer content is processed on documented customer instructions.</td>
+          </tr>
+          <tr>
+            <td>Billing and business records</td>
+            <td>Contract, legitimate interests and legal obligations where applicable.</td>
+          </tr>
+          <tr>
+            <td>Website security and delivery</td>
+            <td>Our legitimate interest in protecting and operating the website.</td>
+          </tr>
+          <tr>
+            <td>Relevant business outreach</td>
+            <td>Legitimate interests only where the assessment supports it and the communication is permitted by PECR; consent where required.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The required form fields help us identify your business enquiry and reply. You can choose not to provide them and email us instead. Optional fields are not required to request a demo. We do not use this website to make solely automated decisions producing legal or similarly significant effects.</p>
+    <h2>Enquiries and marketing are separate</h2>
+    <p>Submitting the demo form does not subscribe you to a newsletter or give blanket marketing consent. We use it to respond to your request. If we contact a business with a relevant unsolicited offer, the rules depend on the recipient and communication method. We do not treat a sole trader’s address as a corporate address simply because it is used for business.</p>
+    <p>You can object to direct marketing at any time by replying to the message or emailing us with the subject “Stop marketing”. We will stop that marketing and keep only the minimum suppression information needed to respect your choice. Where processing relies on consent, you may withdraw it without affecting processing already carried out lawfully.</p>
+    <h2>Providers and recipients</h2>
+    <div className="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Provider or category</th>
+            <th>Role</th>
+            <th>Information involved</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cloudflare</td>
+            <td>Public website hosting, delivery and infrastructure security</td>
+            <td>Website requests, technical information and form content in transit.</td>
+          </tr>
+          <tr>
+            <td>Resend (Plus Five Five, Inc.)</td>
+            <td>Enquiry email delivery</td>
+            <td>Contact details and the content of the submitted enquiry.</td>
+          </tr>
+          <tr>
+            <td>Business email service</td>
+            <td>Receiving and managing correspondence</td>
+            <td>Enquiry emails and subsequent business correspondence.</td>
+          </tr>
+          <tr>
+            <td>Oracle infrastructure, London</td>
+            <td>Ovelah product hosting</td>
+            <td>Account and customer records held in the product, according to the agreed service scope.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Relevant information may also be shared with professional advisers or authorities where necessary and lawful. We do not sell personal information. See <a href="https://resend.com/legal/dpa" target="_blank" rel="noopener noreferrer">Resend’s processing terms</a> and <a href="https://resend.com/legal/subprocessors" target="_blank" rel="noopener noreferrer">provider list</a> for its arrangements.</p>
+    <h2>UK hosting and international processing</h2>
+    <p>The Ovelah product is hosted on {site.productHosting}. The website and enquiry email use separate providers with international infrastructure, including the United States. Ovelah operates from Pakistan, and support or administration may involve access there. UK product hosting does not mean that all information remains exclusively within the UK.</p>
+    <p>Where UK transfer rules apply, an applicable transfer mechanism and any required assessment must be in place. These may include adequacy regulations or appropriate contractual safeguards such as the UK International Data Transfer Agreement or UK Addendum. We do not treat acceptance of this notice as blanket consent to an international transfer. Contact us for the locations and safeguards relevant to your proposed service before sending live customer records.</p>
+    <h2>How long information is kept</h2>
+    <p>Enquiry correspondence is kept while the enquiry and any resulting business relationship remain active, then reviewed for deletion when no longer needed for follow-up or a documented business purpose. Account and billing records may be kept for applicable accounting, tax or legal requirements. Security logs are retained only for the period needed for security and investigation. Minimal opt-out records are kept for as long as needed to avoid contacting you again.</p>
+    <p>Customer content is subject to the service terms and agreed processing instructions. The service terms provide a 30-day locked period after cancellation takes effect, followed by deletion. Export arrangements and backup handling should be confirmed before onboarding or cancellation.</p>
+    <h2>Your rights and complaints</h2>
+    <p>Depending on the law and circumstances, you may have rights to access, correct or erase information, restrict or object to processing, and receive portable data. The right to object to direct marketing applies at any time. Send a request to {site.email}. We may need proportionate identity checks and will respond without undue delay, normally within one month, subject to applicable exceptions.</p>
+    <p>For information controlled by one of our customers, contact that business first. You can complain to us and, where applicable, to the UK <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener noreferrer">Information Commissioner’s Office</a> or your local supervisory authority. You do not have to contact us before exercising that right.</p>
+    <h2>Cookies, security and changes</h2>
+    <p>The website application does not set advertising or analytics cookies or embed marketing pixels. Our <a href="/cookies">cookie information</a> explains the current approach. Avoid putting sensitive information into a demo enquiry. Our <a href="/security">security and data page</a> explains hosting and procurement questions.</p>
+    <p>We update this notice when our processing changes. The date above identifies this version. This website is intended for business use by adults.</p>
+  </LegalPage>;
 }

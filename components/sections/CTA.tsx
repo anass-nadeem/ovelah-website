@@ -10,7 +10,7 @@ export default function CTA() {
             See how Ovelah fits your workflow.
           </h2>
           <p className="mb-8 text-base text-white/80 leading-relaxed">
-            Tell us how your business manages jobs, quotations and invoices today. We'll show you how Ovelah can bring them together.
+            Tell us how your business manages jobs, quotations and invoices today. We&apos;ll show you how Ovelah can bring them together.
           </p>
           <Link
             href="/contact"
