@@ -16,7 +16,7 @@ export const blogs: BlogPost[] = [
   {
     "slug": "uk-contractor-job-management",
     "title": "Choosing Job Management Software for a UK Contracting Business",
-    "metaTitle": "Job Management Software for UK Contractors: A Practical Checklist",
+    "metaTitle": "UK Contractor Job Software: Buying Checklist",
     "metaDescription": "A practical buying checklist for UK HVAC and engineering contractors: client sites, quotations, job records, invoicing, UK hosting and a useful software demo.",
     "category": "UK contractor operations",
     "date": "2026-12-07",
@@ -73,8 +73,8 @@ export const blogs: BlogPost[] = [
   {
     slug: "engineering-maintenance-software",
     title: "How Engineering and Maintenance Companies Stop Losing Money Between the Job and the Invoice",
-    metaTitle: "Engineering & Maintenance Software: Run Contracts Without Chaos",
-    metaDescription: "See how maintenance companies manage service contracts, dispatch, quotations and invoices in one system, and why disconnected tools quietly cost money.",
+    metaTitle: "Engineering Maintenance Software Guide",
+    metaDescription: "A guide to connecting maintenance job records, quotations and invoices. Learn where disconnected paperwork creates gaps between completed work and billing.",
     category: "Engineering & Maintenance",
     date: "2026-10-04",
     readTime: "3 min read",
@@ -127,8 +127,8 @@ export const blogs: BlogPost[] = [
   {
     slug: "hvac-electrical-business-software",
     title: "HVAC and Electrical Contractors: Track Equipment, Win More Quotes, Get Paid Faster",
-    metaTitle: "HVAC & Electrical Business Software: Quotes, Jobs, Assets",
-    metaDescription: "Learn how HVAC and electrical contractors track equipment, schedule inspections and send accurate quotations, all from one connected platform.",
+    metaTitle: "HVAC & Electrical Software: Jobs & Quotes",
+    metaDescription: "Explore how HVAC and electrical contractors organise equipment records, customer sites, service jobs and quotations, with clearer handovers to invoicing.",
     category: "HVAC & Electrical",
     date: "2026-10-04",
     readTime: "3 min read",
@@ -181,8 +181,8 @@ export const blogs: BlogPost[] = [
   {
     slug: "facility-management-software",
     title: "Facility Management: Getting the Right Team to the Right Wing with the Right Materials",
-    metaTitle: "Facility Management Software for Multi-Building Campuses",
-    metaDescription: "How facility teams centralise requests, organise work by location, and send the right people with the right materials, without the back-and-forth.",
+    metaTitle: "Facilities Management: Multi-Site Workflows",
+    metaDescription: "A guide to organising facilities work across buildings and sites. Connect maintenance requests, location records, materials and job details for clearer handovers.",
     category: "Facility Management",
     date: "2026-10-04",
     readTime: "3 min read",
@@ -229,8 +229,8 @@ export const blogs: BlogPost[] = [
   {
     slug: "construction-contracting-software",
     title: "Construction Profitability Is Won or Lost in the Paperwork",
-    metaTitle: "Construction Software: Control Costs, Labour and Invoicing",
-    metaDescription: "Keep project expenses, labour and phased invoicing connected to each job site, so your projects stay profitable from quote to final payment.",
+    metaTitle: "Construction Job Costing & Invoicing Guide",
+    metaDescription: "Explore how construction paperwork connects site jobs, labour, project expenses and invoicing. A practical guide to keeping commercial records in context.",
     category: "Construction & Contracting",
     date: "2026-10-04",
     readTime: "3 min read",

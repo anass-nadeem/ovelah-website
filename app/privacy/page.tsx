@@ -1,7 +1,7 @@
 import LegalPage from "@/components/layout/LegalPage";
 import { constructMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
-export const metadata = constructMetadata({ title: "Privacy Notice | Website, Enquiries & Business Contacts | Ovelah", description: "How Ovelah handles website enquiries, business contacts and customer information, including providers, UK hosting, overseas access and your privacy rights.", url: "https://ovelah.com/privacy" });
+export const metadata = constructMetadata({ title: "Privacy Notice & Data Processing | Ovelah", description: "How Ovelah handles website enquiries, business contacts and customer information, including providers, UK hosting, overseas access and your privacy rights.", url: "https://ovelah.com/privacy" });
 export default function PrivacyPage() {
   return <LegalPage path="/privacy" title="Privacy notice" description="How we use personal information, who helps us process it, and the choices available to you.">
     <h2>Who we are</h2>

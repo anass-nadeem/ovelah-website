@@ -15,7 +15,7 @@ export const industries: SectorPage[] = [
   {
     "slug": "hvac-electrical",
     "label": "HVAC & electrical",
-    "title": "HVAC job management software for UK contractors",
+    "title": "HVAC & Electrical Job Management Software",
     "description": "Keep service jobs, customer sites, technical quotations and invoices connected. A practical workspace for HVAC and electrical contracting businesses.",
     "headline": "The right context for every service visit.",
     "intro": "A customer can have several buildings, dozens of assets and a long maintenance history. The job record needs to tell the office which site the work belongs to before anyone starts preparing the quotation.",
@@ -46,7 +46,7 @@ export const industries: SectorPage[] = [
   {
     "slug": "engineering-maintenance",
     "label": "Engineering & maintenance",
-    "title": "Maintenance job management software for UK engineering teams",
+    "title": "Engineering Maintenance Job Management Software",
     "description": "Organise engineering maintenance work across clients and sites. Keep jobs, quotations, service records and invoicing connected with Ovelah.",
     "headline": "Technical work needs a clear operational record.",
     "intro": "Maintenance businesses depend on repeat customers and reliable handovers. Keep the customer, location and commercial details in context as work moves between the field and the office.",
@@ -77,7 +77,7 @@ export const industries: SectorPage[] = [
   {
     "slug": "facility-management",
     "label": "Facilities management",
-    "title": "Job management software for UK facilities teams",
+    "title": "Facilities Job Management Software",
     "description": "Bring client sites, maintenance requests, job costs and invoices into one workflow. Ovelah helps facilities management businesses keep their records connected.",
     "headline": "Many buildings. One clearer picture.",
     "intro": "Whether you look after a group of branches or several client properties, every request needs a precise place in the records. Keep the parent customer separate from the individual site without losing the connection.",
@@ -108,7 +108,7 @@ export const industries: SectorPage[] = [
   {
     "slug": "mep-contractors",
     "label": "MEP contractors",
-    "title": "Job and cost management software for UK MEP contractors",
+    "title": "MEP Contractor Job & Cost Management Software",
     "description": "Keep mechanical, electrical and plumbing jobs connected to clients, sites, quotations, expenses and invoices. Explore Ovelah for UK MEP contractors.",
     "headline": "Keep the commercial detail close to the work.",
     "intro": "MEP jobs combine several trades and a lot of information. The quotation, site details and associated costs should be easy to follow together as the work develops.",
@@ -141,7 +141,7 @@ export const solutions: SectorPage[] = [
   {
     "slug": "job-management",
     "label": "Job management",
-    "title": "Job management software for UK service contractors",
+    "title": "Job Tracking & Management Software",
     "description": "Keep each job connected to its client, site and commercial records. Practical job tracking for UK HVAC, electrical and engineering maintenance businesses.",
     "headline": "Give the next person the whole picture.",
     "intro": "A useful job record connects the original request to the location, requirements and commercial details. Ovelah gives the office a consistent place to follow the work.",
@@ -172,7 +172,7 @@ export const solutions: SectorPage[] = [
   {
     "slug": "quotation-billing",
     "label": "Quotations & invoicing",
-    "title": "Quotation and invoicing software for UK contractors",
+    "title": "Quotation & Invoicing Software for Contractors",
     "description": "Prepare job quotations and keep invoices, expenses and balances connected. Explore Ovelah’s commercial workflow for UK service and maintenance contractors.",
     "headline": "Keep the quotation connected to the job.",
     "intro": "The customer, location, labour and materials provide the context for a useful quotation. Keep that context available when completed work moves towards invoicing.",

@@ -9,8 +9,8 @@ import HeroWorkflowVisual from "@/components/home/HeroWorkflowVisual";
 import { constructMetadata } from "@/lib/seo";
 import { homeFaqs, site } from "@/lib/site";
 export const metadata = constructMetadata({
-  title: "Job Management Software for UK HVAC & Engineering Contractors | Ovelah",
-  description: "Keep clients, sites, jobs, quotations and invoices connected. Job management software for UK HVAC and engineering contractors. From £49/month. Book a demo.",
+  title: "Job Management Software for UK Contractors | Ovelah",
+  description: "Connect clients, sites, jobs, quotations and invoices in one workspace. Built for UK HVAC, electrical and maintenance contractors. Book your Ovelah demo.",
   url: site.url,
 });
 const capabilities = [

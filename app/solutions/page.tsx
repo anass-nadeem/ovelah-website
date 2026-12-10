@@ -3,7 +3,7 @@ import Container from "@/components/ui/Container";
 import { DemoCTA, PageIntro } from "@/components/ui/Marketing";
 import { solutions } from "@/lib/data/marketing";
 import { constructMetadata } from "@/lib/seo";
-export const metadata = constructMetadata({ title: "Job Management, Quotation & Invoicing Solutions | Ovelah UK", description: "Connect operational work with commercial records. Explore job management and quotation-to-invoice workflows for UK service contractors.", url: "https://ovelah.com/solutions" });
+export const metadata = constructMetadata({ title: "Job, Quotation & Invoicing Software | Ovelah", description: "Keep service jobs, quotations and invoices connected to the right client and site. Explore practical software workflows for UK maintenance contractors.", url: "https://ovelah.com/solutions" });
 export default function SolutionsPage() {
   return <main>
     <PageIntro eyebrow="Solutions" title="Make the handovers simpler." description="From the request arriving in the office to the invoice reaching the customer, keep the details connected to the job." />

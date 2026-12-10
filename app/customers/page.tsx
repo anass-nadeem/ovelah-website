@@ -3,7 +3,7 @@ import Link from "@/components/ui/CampaignLink";
 import Container from "@/components/ui/Container";
 import { DemoCTA, PageIntro } from "@/components/ui/Marketing";
 import { constructMetadata } from "@/lib/seo";
-export const metadata = constructMetadata({ title: "Customer Story | Engineering & Maintenance Operations | Ovelah", description: "Explore how Infinity Engineering Solutions uses Ovelah to connect clients, sites, jobs, quotations and invoicing in its maintenance operations.", url: "https://ovelah.com/customers" });
+export const metadata = constructMetadata({ title: "Customer Stories: Engineering & Maintenance | Ovelah", description: "See how Infinity Engineering Solutions uses Ovelah to connect clients, sites, service jobs, quotations and invoices across its maintenance operations.", url: "https://ovelah.com/customers" });
 export default function CustomersPage() {
   return <main>
     <PageIntro eyebrow="Customer story" title="Built with real operations in view." description="Explore the connected workflow used by Infinity Engineering Solutions. A practical example for maintenance businesses considering a clearer way to manage the work." />

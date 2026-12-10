@@ -128,6 +128,10 @@ Every indexable page has a specific title, description and canonical URL. The si
 
 No invented UK address, local-business listing, review stars or FAQ rich-result promise is used. Do not mass-produce city pages for places where there is no distinct content or presence.
 
+Metadata positioning was reviewed on 10 December 2026 against the public messaging of [Simpro](https://www.simprogroup.com/), [Joblogic](https://www.joblogic.com/) and [ServiceTitan](https://www.servicetitan.com/). Titles lead with the product category or trade-specific intent; descriptions explain the connected workflow and a relevant next step. Blog titles signal guides rather than product landing pages, and their Open Graph tags identify articles with publication dates. Competitor rankings, customer counts and certifications are not Ovelah claims.
+
+The existing brand mark in `public/icon.svg` is also supplied as `app/favicon.ico` (16/32/48/256px), `app/icon.png` (192px) and `app/apple-icon.png` (180px). Next.js generates the icon links. The organisation logo references the PNG, and WebSite structured data declares the Ovelah site name. Verify these URLs remain crawlable when changing security rules. Google must recrawl the homepage and icon before a search-result favicon can update; use Search Console URL Inspection to request a homepage crawl. See [Google's favicon guidance](https://developers.google.com/search/docs/appearance/favicon-in-search).
+
 After release, verify the domain in Google Search Console and submit /sitemap.xml. Inspect representative canonical pages and index coverage, then use real search queries and sales questions to choose the next useful article. Rankings and rich results are not guaranteed.
 
 ## Cloudflare deployment

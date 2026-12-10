@@ -3,7 +3,7 @@ import Container from "@/components/ui/Container";
 import { DemoCTA, PageIntro, ProductScreenshot } from "@/components/ui/Marketing";
 import WorkflowStepper from "@/components/home/WorkflowStepper";
 import { constructMetadata } from "@/lib/seo";
-export const metadata = constructMetadata({ title: "Contractor Operations Platform | Jobs, Quotes & Invoices | Ovelah", description: "Explore Ovelah’s connected workspace for clients, sites, jobs, quotations, invoices, expenses and assets. Built for UK service and maintenance contractors.", url: "https://ovelah.com/platform" });
+export const metadata = constructMetadata({ title: "Contractor Job Management Platform | Ovelah", description: "Explore one connected workspace for client records, sites, jobs, quotations, invoices, expenses and balances. See how Ovelah fits your contracting business.", url: "https://ovelah.com/platform" });
 const pillars = [
   { label: "Customer context", title: "A client can have many sites. Keep both clear.", text: "Organise the customer relationship separately from individual service locations. Keep each job connected to the right client and site.", image: "/ui-locations.png", alt: "Customer locations in the Ovelah platform", items: ["Customer and contact records", "Separate site and location records", "Job context available to the office"] },
   { label: "Operational work", title: "Give the job a place to live.", text: "Keep requirements and job details together as work moves through the business. The quotation and invoice remain part of that operational context.", image: "/ui-jobs.png", alt: "Job records in Ovelah", items: ["A consistent job record", "Quotations against the work required", "A connection between operations and billing"] },

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
   const post = getBlogBySlug((await params).slug);
   if (!post)
     notFound();
-  return constructMetadata({ title: post.metaTitle + " | Ovelah", description: post.metaDescription, url: `${site.url}/blog/${post.slug}` });
+  return constructMetadata({ title: post.metaTitle + " | Ovelah", description: post.metaDescription, url: `${site.url}/blog/${post.slug}`, article: { publishedTime: post.date, modifiedTime: site.updated } });
 }
 export default async function BlogPostPage({ params }: Props) {
   const post = getBlogBySlug((await params).slug);

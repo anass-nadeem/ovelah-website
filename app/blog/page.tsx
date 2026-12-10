@@ -3,7 +3,7 @@ import Container from "@/components/ui/Container";
 import { DemoCTA, PageIntro } from "@/components/ui/Marketing";
 import { blogs } from "@/lib/data/blogs";
 import { constructMetadata } from "@/lib/seo";
-export const metadata = constructMetadata({ title: "Contractor Operations Guides | UK Jobs, Quotes & Invoicing | Ovelah", description: "Practical guides for UK HVAC, engineering maintenance, MEP and facilities teams. Explore better handovers between site records, jobs, quotations and invoicing.", url: "https://ovelah.com/blog" });
+export const metadata = constructMetadata({ title: "UK Contractor Guides: Jobs, Quotes & Invoices | Ovelah", description: "Practical guides for UK HVAC, engineering and maintenance businesses. Explore client sites, job records, quotations, invoicing and choosing software.", url: "https://ovelah.com/blog" });
 export default function BlogPage() {
   return <main>
     <PageIntro eyebrow="The operations journal" title="Better records.<br />Better handovers." description="Practical thinking for contractors who want to spend less time reconstructing the paperwork and more time running the work." />
