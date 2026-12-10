@@ -132,7 +132,9 @@ After release, verify the domain in Google Search Console and submit /sitemap.xm
 
 ## Cloudflare deployment
 
-The existing OpenNext/Workers setup is retained:
+The website uses OpenNext/Workers. Marketing pages use the read-only static-assets cache with cache interception, so Cloudflare can serve the build-time pages without rendering them on every visit. Publish a new build to change page content; this cache does not support runtime revalidation. The contact API remains dynamic.
+
+`ovelah.com` is a Worker Custom Domain. `www.ovelah.com/*` uses a Worker Route over its existing proxied DNS record; both are declared in `wrangler.jsonc`. Requests reaching the application on `www` permanently redirect to the canonical apex domain, preserving their path and query string. Both hostnames must reach the Worker: an application redirect alone cannot repair a Cloudflare 522 from an unconnected hostname.
 
 ```text
 npm run cf-build
@@ -140,7 +142,9 @@ npm run preview
 npm run deploy
 ```
 
-Set RESEND_API_KEY and CONTACT_EMAIL as Worker secrets through the owner’s Cloudflare account; do not commit values. Confirm the IMAGES binding, public domain and delivery sender before release. The production website has not been deployed as part of this source change.
+Set RESEND_API_KEY and CONTACT_EMAIL as Worker secrets through the owner’s Cloudflare account; do not commit values. Confirm the IMAGES binding, apex Custom Domain, www Worker Route and delivery sender before release. Keep the www DNS record proxied through Cloudflare so its Worker Route runs. A Worker Route lets us use the existing record without replacing DNS records; leave mail and other subdomains alone.
+
+After deployment, verify `https://ovelah.com` returns 200 and `https://www.ovelah.com/contact?utm_source=check` redirects to `https://ovelah.com/contact?utm_source=check`. Check a fresh browser session for failed scripts, styles and images. Navigation links avoid automatic route prefetching to keep the first visit focused on the requested page; campaign attribution and client-side navigation still work on click.
 
 ## Primary guidance reviewed
 

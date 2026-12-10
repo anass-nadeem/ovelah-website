@@ -4,6 +4,19 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      {
+        // OpenNext leaves an empty optional wildcard unresolved in the destination.
+        source: "/",
+        has: [{ type: "host", value: "www.ovelah.com" }],
+        destination: "https://ovelah.com/",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.ovelah.com" }],
+        destination: "https://ovelah.com/:path*",
+        permanent: true,
+      },
       { source: "/erp", destination: "/platform", permanent: true },
       { source: "/product", destination: "/platform", permanent: true },
       { source: "/clients", destination: "/customers", permanent: true },
