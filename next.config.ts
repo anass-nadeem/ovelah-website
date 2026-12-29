@@ -1,6 +1,19 @@
+import { discoverPages } from "./lib/sitemap-pages";
+import { site } from "./lib/site";
 import type { NextConfig } from "next";
 
+const pageRedirects = [
+  { source: "/erp", destination: "/platform", permanent: true },
+  { source: "/product", destination: "/platform", permanent: true },
+  { source: "/clients", destination: "/customers", permanent: true },
+  { source: "/industries/construction", destination: "/industries/mep-contractors", permanent: true },
+];
+
 const nextConfig: NextConfig = {
+  env: {
+    SITEMAP_REDIRECTS: JSON.stringify(pageRedirects.map(rule => rule.source)),
+    SITEMAP_PAGES: JSON.stringify(discoverPages("app", site.url)),
+  },
   poweredByHeader: false,
   async redirects() {
     return [
@@ -17,10 +30,7 @@ const nextConfig: NextConfig = {
         destination: "https://ovelah.com/:path*",
         permanent: true,
       },
-      { source: "/erp", destination: "/platform", permanent: true },
-      { source: "/product", destination: "/platform", permanent: true },
-      { source: "/clients", destination: "/customers", permanent: true },
-      { source: "/industries/construction", destination: "/industries/mep-contractors", permanent: true },
+      ...pageRedirects,
     ];
   },
   async headers() {
