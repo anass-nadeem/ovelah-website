@@ -1,0 +1,486 @@
+[
+  {
+    "path": "/alternatives/joblogic",
+    "title": "Joblogic alternative UK | Compare licences and PPM",
+    "h1": "A Joblogic alternative for UK contractors",
+    "description": "Count everyone who needs a login, then price the work you actually do. A reactive electrical team and a contractor managing annual service contracts need different quotes.",
+    "name": "Joblogic",
+    "topic": "What would ten logins cost?",
+    "lead": "Standard starts at £49 per user per month, billed annually. Eight engineers and two office users come to £490 a month or £5,880 a year at that rate. Include a director who signs in separately and the annual figure rises by £588. These are illustrations before any extras.",
+    "items": [
+      [
+        "Logins",
+        "Office staff, managers and engineers who sign in count. Customers, suppliers and subcontractors using the portal are excluded.",
+        "Business pricing from £49 a month. Ask for a written allowance for all ten people."
+      ],
+      [
+        "Reactive work",
+        "Standard lists sites, assets, job costing, a mobile app and invoicing.",
+        "Connect a site request to a job, quotation and invoice. Check the engineer’s access on site."
+      ],
+      [
+        "Contract work",
+        "Premium adds PPM contracts, route scheduling and tracking. Premium and Enterprise are priced on request.",
+        "Test a due visit and follow-up quotation. Confirm contract scheduling separately."
+      ],
+      [
+        "Rollout",
+        "Smaller teams can often self-serve. Premium includes structured onboarding. Enterprise has a named lead. Larger integrations may incur fees.",
+        "Agree import scope and training costs separately."
+      ]
+    ],
+    "decision": [
+      "Who needs a contract plan?",
+      "Shortlist Joblogic Premium if your dispatcher needs routes and contract visits together. For a team mainly chasing sign-off on reactive work, test the Ovelah handover first. Ask both suppliers to price the same list of users, integrations and support for twelve months."
+    ],
+    "checks": [
+      "List every login and distinguish portal contacts.",
+      "Separate recurring contracts from open call-outs and export both with site IDs.",
+      "Reconcile the first month of due visits and unpaid invoices against the original lists."
+    ],
+    "faq": [
+      [
+        "Can I compare the two £49 figures directly?",
+        "No. One is a starting rate per user on annual billing. The other is a starting business price with scope agreed by quote."
+      ],
+      [
+        "Which job should we try?",
+        "Choose a reactive visit that led to quoted work. Ask a manager to find the original request from the invoice, then repeat with a contract visit."
+      ]
+    ],
+    "sources": [
+      "Plans, licence rules and onboarding",
+      "https://www.joblogic.com/pricing/"
+    ],
+    "record": [
+      "Ten logins · example",
+      "Field engineers:8",
+      "Office team:2",
+      "Standard starting rate:£49 / user",
+      "Annual illustration:£5,880"
+    ],
+    "demo": "Bring your staff list and one maintenance contract.",
+    "industry": "hvac-electrical",
+    "modified": "2026-12-31",
+    "meta": "Compare Joblogic Standard, Premium and Enterprise with Ovelah. Calculate the cost of field and office logins and check PPM and onboarding needs."
+  },
+  {
+    "path": "/alternatives/bigchange",
+    "title": "BigChange alternative UK | Job sheets and van stock",
+    "h1": "A BigChange alternative for UK mobile teams",
+    "description": "An engineer fits a fan motor and forgets to record it. The job sheet has already gone to the client. Use that one repair to test how the office, van and accounts team stay in step.",
+    "name": "BigChange",
+    "topic": "Follow a spare from depot to invoice",
+    "lead": "Ask the demonstrator to allocate a motor to a van, use it against a particular cold room and close the job without the part. Now add the missing item using the approved correction process. This is a buying test, not a reported fault.",
+    "items": [
+      [
+        "Stock allocation",
+        "BigChange documents stock lists and links to jobs and engineers.",
+        "Ovelah records assets and expenses. Verify van balances and stock movements separately."
+      ],
+      [
+        "Site paperwork",
+        "Customisable digital job sheets can be shared on completion. Equipment setup can associate a worksheet with a model.",
+        "Jobs link to sites and commercial records. Ask to see a corrected sheet and the client copy."
+      ],
+      [
+        "Training",
+        "BigChange describes stock and equipment setup training. Confirm availability and cost for your rollout.",
+        "Agree who prepares the parts list and trains engineers. Additional training is quoted separately."
+      ],
+      [
+        "Budget",
+        "Request a quote covering vehicles, mobile users and stock requirements.",
+        "From £49 a month by business scope. Confirm any additional tools needed."
+      ]
+    ],
+    "decision": [
+      "What should change after the correction?",
+      "Check that the van count falls once, the right unit’s repair history shows the motor, the revised sheet is identifiable and the invoice includes one charge. Ask who can change a closed job and how accounts handles an invoice already sent. Record any manual steps."
+    ],
+    "checks": [
+      "Export part numbers, van locations and opening counts.",
+      "Match serialised units to sites and keep previous worksheets accessible.",
+      "Count one van after the pilot and check credits, unused returns and fitted parts."
+    ],
+    "faq": [
+      [
+        "Who should shortlist BigChange?",
+        "Teams coordinating mobile staff and stock across vehicles should explore its stock tools. If site-to-invoice traceability is the main gap, test Ovelah on a return visit before changing inventory systems."
+      ],
+      [
+        "What if a part is under warranty?",
+        "Repeat the test at zero charge. The stock movement and repair record should still be explainable even when no item is billed."
+      ]
+    ],
+    "sources": [
+      "Pricing enquiry",
+      "https://www.bigchange.com/pricing",
+      "Job cards",
+      "https://www.bigchange.com/features/job-cards",
+      "Stock control",
+      "https://www.bigchange.com/blog/field-service-stock-control-management",
+      "Equipment setup and training",
+      "https://www.bigchange.com/blog/how-to-set-up-and-sort-your-stock-hassle-free-with-bigchange"
+    ],
+    "record": [
+      "Van stock · test case",
+      "Cold room:CR-02",
+      "Motors issued:2",
+      "Fitted on site:1",
+      "Expected balance:1"
+    ],
+    "demo": "Walk through a missed part with your service manager.",
+    "industry": "refrigeration",
+    "modified": "2026-12-31",
+    "meta": "Compare BigChange and Ovelah for UK mobile teams. Test van stock, job sheets and equipment history with a spare missed on a completed job."
+  },
+  {
+    "path": "/alternatives/simpro",
+    "title": "Simpro alternative UK | Setup, migration and training",
+    "h1": "A Simpro alternative for UK service teams",
+    "description": "Before moving ten years of job records, decide what an engineer needs on Monday morning. A small MEP business can lose more time cleaning duplicate sites than learning a new screen.",
+    "name": "Simpro",
+    "topic": "Build a first-year implementation budget",
+    "lead": "Use four lines on your budget sheet. Enter the supplier’s subscription for twelve months, initial setup, optional add-ons and your own staff cover. For example, six engineers in two hours of training need twelve engineer-hours of cover, before the office session.",
+    "items": [
+      [
+        "Subscription",
+        "Simpro quotes by office and field team size and add-ons. Monthly and annual billing are available.",
+        "From £49 a month for an agreed business scope. Get volume and support limits in writing."
+      ],
+      [
+        "Initial fee",
+        "Simpro confirms an initial fee for onboarding, training and migration. Complexity and support affect the quote.",
+        "Migration and training are separately quoted where required. Specify which records need importing."
+      ],
+      [
+        "Training",
+        "Simpro offers remote implementation and can arrange on-site consultancy.",
+        "Bring the dispatcher and accounts lead to a scoped trial. Agree any additional instruction."
+      ],
+      [
+        "Operational scope",
+        "Inventory, purchasing and project management are part of Simpro’s published offering. Check package inclusions.",
+        "Start with client, site, job, quotation and invoice records. Establish any project costing requirements upfront."
+      ]
+    ],
+    "decision": [
+      "When is a wider rollout worthwhile?",
+      "Simpro merits a closer look if project purchasing and service stock need to move together. A smaller maintenance desk may prefer to trial Ovelah around live call-outs first. Give the office lead a morning to rehearse the switch and log where a consultant is needed."
+    ],
+    "checks": [
+      "Deduplicate client names without merging separate sites.",
+      "Import a sample with an open quote, a part-paid invoice and a return visit. Compare balances.",
+      "Agree a cut-off, read-only archive and rollback owner before closing the old account."
+    ],
+    "faq": [
+      [
+        "Does Simpro publish a flat migration charge?",
+        "Its pricing FAQ describes a variable setup fee. Ask whether historic attachments, accounting integration and a second import are included."
+      ],
+      [
+        "How much history should we move?",
+        "Start with what staff need for open work, warranties and outstanding balances. Agree retention and secure archive access for everything else."
+      ]
+    ],
+    "sources": [
+      "Pricing, setup fees and implementation FAQ",
+      "https://www.simprogroup.com/pricing"
+    ],
+    "record": [
+      "Training · example",
+      "Engineers:6",
+      "Session:2 hours",
+      "Office session:Separate",
+      "Field cover:12 hours"
+    ],
+    "demo": "Bring a sample site list and map your first week.",
+    "industry": "mep-contractors",
+    "modified": "2026-12-31",
+    "meta": "Compare Simpro setup fees, training and data migration with an Ovelah trial. Plan a realistic switch for a small UK service team."
+  },
+  {
+    "path": "/alternatives/servicem8",
+    "title": "ServiceM8 alternative UK | Devices, jobs and sites",
+    "h1": "A ServiceM8 alternative for UK contractors",
+    "description": "A team of four can open more jobs than a team of twelve. Count new jobs in your busiest month, then try a multi-site customer on the phones your engineers carry.",
+    "name": "ServiceM8",
+    "topic": "Count jobs as well as people",
+    "lead": "Imagine 12 shops with three planned visits each and 18 reactive calls. If each creates a new job, that is 54 jobs. Compare that with Starter’s 50 before deciding which plan to cost. Ask how callbacks, cancellations and repeat visits count.",
+    "items": [
+      [
+        "Plan basis",
+        "Free lists one user and 30 jobs a month. Starter lists £25 a month, unlimited users and 50 jobs a month.",
+        "Business quotes start at £49 a month. Confirm included users, sites and job volumes."
+      ],
+      [
+        "Phones",
+        "ServiceM8 supports iOS and Android. It describes the apps as nearly identical. Check individual features on both.",
+        "Test your actual devices. Confirm required mobile functions and connectivity before committing."
+      ],
+      [
+        "Equipment",
+        "ServiceM8 documents client asset records and on-site locations. Check plan eligibility.",
+        "Ovelah lists asset information and site records. Demonstrate the link needed for each unit."
+      ],
+      [
+        "Forms",
+        "ServiceM8 says custom forms require Growing or higher. Purchased forms are available across plans.",
+        "Bring a client’s reporting format and establish which fields need a separate document."
+      ]
+    ],
+    "decision": [
+      "One payer, twelve site contacts",
+      "ServiceM8 is worth testing for small mobile teams wanting app-based work with predictable job numbers. Consider Ovelah when tracing requests across sites to a central payer is the priority. Ask each supplier to send the service record to the branch while keeping prices with head office."
+    ],
+    "checks": [
+      "Map each site contact and the head-office invoice address.",
+      "List phone models, operating systems and forms used by each trade.",
+      "Move one recurring visit and a reactive call for the same client. Check recipients and next dates."
+    ],
+    "faq": [
+      [
+        "Do Android engineers have to switch to iPhone?",
+        "ServiceM8 offers Android software. Run the same asset, form and payment tasks on each handset before buying devices."
+      ],
+      [
+        "How should we compare seasonal costs?",
+        "Count new jobs by month across a full year. Ask for the cost of exceeding an allowance and check whether plan changes affect your forms."
+      ]
+    ],
+    "sources": [
+      "UK plans, forms and device FAQ",
+      "https://www.servicem8.com/uk/pricing",
+      "Asset locations",
+      "https://www.servicem8.com/uk/features-asset-management"
+    ],
+    "record": [
+      "Shop visits · example",
+      "Sites:12",
+      "Planned jobs:36",
+      "Call-outs:18",
+      "New jobs:54"
+    ],
+    "demo": "Try two branches with one billing address.",
+    "industry": "commercial-catering",
+    "modified": "2026-12-31",
+    "meta": "Compare ServiceM8 and Ovelah for multi-site work. Check UK job allowances, Android and iOS support, custom forms and head-office billing."
+  },
+  {
+    "path": "/solutions/asset-management",
+    "title": "Asset management software for UK maintenance contractors",
+    "h1": "Asset management software for UK maintenance contractors",
+    "description": "Two identical chillers sit behind the same kitchen. One had a probe replaced last week. Give the next engineer enough detail to identify the right unit before ordering another part.",
+    "name": "Equipment records",
+    "topic": "What should an engineer find on a repeat call-out?",
+    "lead": "A site address gets the van to the right door. An asset reference gets the engineer to the right machine. Use the following record when assessing a maintenance system.",
+    "items": [
+      [
+        "Identify the unit",
+        "Record the client, branch, plant room and tag. Copy model and serial numbers separately from the rating plate. A model identifies a range, while the serial number distinguishes a unit."
+      ],
+      [
+        "Read the last visit",
+        "Find the previous symptom, readings, repair date and job number. A second high-temperature alarm may need a different diagnosis. Check what the engineer tested after the repair."
+      ],
+      [
+        "Trace the part",
+        "Keep the fitted part number, quantity and warranty reference against the visit. Distinguish a part recommended on a quotation from one actually fitted."
+      ],
+      [
+        "Close the loop",
+        "Record the outcome and any return visit. Retain the old serial number when replacing a unit so earlier repairs stay attributable."
+      ]
+    ],
+    "decision": [
+      "What can you check in Ovelah?",
+      "Ovelah includes asset information, site records and jobs linked to quotes and invoices. Bring two similar units to a demo and ask to retrieve one unit’s repairs. Confirm serial-number search, parts history and asset-level links before relying on them."
+    ],
+    "checks": [],
+    "faq": [
+      [
+        "What if a serial number is unreadable?",
+        "Assign a unique site tag and record the exact location. Flag the serial for verification instead of guessing it."
+      ],
+      [
+        "Should a moved unit get a new record?",
+        "Keep its identity and date the location change. Make sure historic jobs still show where the work took place."
+      ]
+    ],
+    "sources": [],
+    "record": [
+      "Chiller · example record",
+      "Location:Kitchen west",
+      "Tag:CH-02",
+      "Model / serial:CX4 / 0281",
+      "Last repair:Probe fitted"
+    ],
+    "demo": "Trace one unit across two call-outs.",
+    "industry": "refrigeration",
+    "modified": "2026-12-31",
+    "meta": "Assess asset management software for UK maintenance contractors. Trace a serial number, prior repairs and fitted parts on a repeat call-out."
+  },
+  {
+    "path": "/solutions/planned-maintenance",
+    "title": "Planned preventive maintenance software UK | Ovelah",
+    "h1": "Planned preventive maintenance software for UK teams",
+    "description": "A completed PPM visit can still leave a repair outstanding. Keep the visit date, the client’s decision and the next service visible as separate commitments.",
+    "name": "PPM planning",
+    "topic": "Run a Monday review of the service diary",
+    "lead": "Start with the contract frequency and access window. For a visit due on 15 June, a booking on 18 June is still late unless an authorised change moves the deadline. Keep both dates.",
+    "items": [
+      [
+        "Due this week",
+        "Check site access, visit scope and the assigned engineer. Agree a fallback contact for locked plant rooms."
+      ],
+      [
+        "Overdue",
+        "Keep the original due date when access fails. Record the reason, who will rebook and the date the client was told."
+      ],
+      [
+        "Remedials",
+        "Close the completed inspection with its findings. Give each repair a reference, quote, decision owner and chase date. A sent quotation still needs a decision."
+      ],
+      [
+        "Client review",
+        "Summarise completed work, exceptions and the next due dates by site. Compare with previous service history to identify repeated faults."
+      ]
+    ],
+    "decision": [
+      "Test the handover to repairs",
+      "Ovelah connects jobs to customers, locations and quotations. Bring one planned visit with two remedials and ask how to follow each decision. Confirm recurring job creation, overdue alerts and report exports. Keep a separate diary until you have verified those steps."
+    ],
+    "checks": [],
+    "faq": [
+      [
+        "Does a late visit change the next due date?",
+        "Check the contract. Some dates stay fixed, while others run from completion. Record which rule you applied."
+      ],
+      [
+        "Is a monthly summary proof of compliance?",
+        "No. Keep the required inspection records, certificates and responsible sign-offs for the equipment and contract concerned."
+      ]
+    ],
+    "sources": [],
+    "record": [
+      "June review · example",
+      "Site:York depot",
+      "Visit due:15 June",
+      "Completed:18 June",
+      "Repair Q-42:Awaiting approval"
+    ],
+    "demo": "Follow a planned visit through to an approved repair.",
+    "industry": "engineering-maintenance",
+    "modified": "2026-12-31",
+    "meta": "Review UK planned preventive maintenance software with a practical PPM checklist for due visits, overdue work, repair approvals and client reports."
+  },
+  {
+    "path": "/solutions/mobile-job-sheets",
+    "title": "Mobile job sheet software UK | Engineer handover",
+    "h1": "Mobile job sheet software for UK service teams",
+    "description": "Before the engineer leaves site, can the office tell what was fixed, what was fitted and what still needs approval? Try this handover on a phone between two calls.",
+    "name": "Field paperwork",
+    "topic": "From assigned job to invoice-ready record",
+    "lead": "Use a real job with a return visit. Ask an engineer to complete the steps below while someone in accounts checks what reaches the office.",
+    "items": [
+      [
+        "Before arrival",
+        "Check the job reference, address, access contact, equipment and reported fault. Flag a missing purchase order early."
+      ],
+      [
+        "On site",
+        "Describe the fault found, work performed and test result. Reference permitted evidence such as a reading or photo. Avoid capturing bystanders or private paperwork."
+      ],
+      [
+        "Parts and time",
+        "Enter the quantity and part code alongside labour and travel. Mark items supplied by the client so they stay off the bill."
+      ],
+      [
+        "At completion",
+        "State whether the unit is back in service. Name the person responsible for follow-up. Accounts can check chargeable lines against the quote and PO before invoicing."
+      ]
+    ],
+    "decision": [
+      "Try your own handset",
+      "Ovelah connects the site and job to quotation and invoice records. Ask to see how the engineer’s notes reach that record. Verify assignment, uploads, sign-off and parts entry on your devices. Keep your current evidence process during the trial."
+    ],
+    "checks": [],
+    "faq": [
+      [
+        "Can an engineer work without signal?",
+        "Offline use is unconfirmed. Test a basement visit with connectivity disabled and check what survives reconnection before depending on it."
+      ],
+      [
+        "What makes a sheet ready for accounts?",
+        "The office can match authorisation, work, labour and materials to the right payer. Leave disputed extras pending until the customer agrees."
+      ]
+    ],
+    "sources": [],
+    "record": [
+      "Job 184 · example",
+      "Site:Leeds kitchen",
+      "Fault:Fan stopped",
+      "Fitted:1 × relay",
+      "Outcome:Test passed"
+    ],
+    "demo": "Bring a completed sheet and check the office copy.",
+    "industry": "hvac-electrical",
+    "modified": "2026-12-31",
+    "meta": "Choose mobile job sheet software for a UK service team. Follow a job from site instructions and parts used to the checks accounts needs before billing."
+  },
+  {
+    "path": "/resources/maintenance-report-template",
+    "title": "Monthly maintenance report template UK | Free sample",
+    "h1": "Monthly maintenance report template for UK contractors",
+    "description": "Give your client a one-page view of completed work, open repairs and decisions due. Print the June example or download an editable CSV with sample and blank rows. No sign-up.",
+    "name": "Client reporting",
+    "topic": "June 2026 · Northmere Kitchens",
+    "lead": "Fictional example for two UK sites. Reporting period 1–30 June. Prepared by Rowan Service Co. on 30 June. Two visits completed, one repair waiting for approval and two next visits booked.",
+    "items": [
+      [
+        "Leeds · J-184",
+        "8 June · Extract fan relay replaced and tested. Closed. Next service 8 September 2026."
+      ],
+      [
+        "York · J-192",
+        "18 June · Cold room serviced. Door seal split. Inspection complete, repair open. Next service 18 September 2026."
+      ],
+      [
+        "Repair R-17 · York",
+        "Q-42 for £180 excluding VAT sent 19 June. Client facilities lead to approve or decline by 3 July. Service desk to chase on 6 July if unanswered."
+      ],
+      [
+        "Approval log",
+        "Leeds site lead accepted J-184 on 8 June. York repair authority pending. Record approver, date and PO before ordering. Report acknowledgement alone does not authorise spend."
+      ]
+    ],
+    "decision": [
+      "Prepare your own month-end copy",
+      "Save a separate file per client. Replace the examples with job references from your register. Reconcile open work with last month, check the next service dates and remove internal notes before sharing. Keep the supporting job sheets available for queries."
+    ],
+    "checks": [],
+    "faq": [
+      [
+        "How do I print only the report?",
+        "Use Print in your browser and choose A4 portrait or Save as PDF. The print layout removes navigation and sales content."
+      ],
+      [
+        "Can I use this without Ovelah?",
+        "Yes. Open the CSV in a spreadsheet, keep the headings and duplicate the blank rows for each site. This is a standalone template, not an automated export."
+      ]
+    ],
+    "sources": [],
+    "record": [
+      "June · fictional summary",
+      "Sites:2",
+      "Visits completed:2",
+      "Repairs open:1",
+      "Decision due:3 July"
+    ],
+    "demo": "Discuss how to prepare your client report from job records.",
+    "industry": "facility-management",
+    "modified": "2026-12-31",
+    "meta": "Download a free UK monthly maintenance report template in CSV or print the A4 example. Track repairs, approvals, owners and next visits without signing up."
+  }
+]
