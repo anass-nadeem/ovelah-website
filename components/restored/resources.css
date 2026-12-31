@@ -1,0 +1,258 @@
+.resource-page .intro-copy {
+  max-width: 760px;
+}
+.resource-actions {
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+  display: flex;
+}
+.resource-small {
+  max-width: 80ch;
+  margin-top: 18px;
+  font-size: 0.875rem;
+}
+.resource-reading {
+  max-width: 80ch;
+}
+.resource-reading h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+.resource-reading > p,
+.resource-reading > ul {
+  margin-top: 20px;
+}
+.resource-reading ul {
+  color: var(--muted);
+  padding-left: 22px;
+}
+.resource-reading li + li {
+  margin-top: 10px;
+}
+.resource-page .content-card p {
+  margin-top: 15px;
+}
+.resource-page .content-card .text-link {
+  margin-top: 18px;
+}
+.report-template {
+  border: 1px solid var(--line);
+  background: #fff;
+  max-width: 950px;
+  margin-inline: auto;
+  padding: 36px;
+}
+.report-template > p {
+  margin-top: 16px;
+}
+.report-template section {
+  border-top: 1px solid var(--line);
+  margin-top: 30px;
+  padding-top: 24px;
+}
+.report-template h3 {
+  font-size: 1.25rem;
+}
+.report-fields {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px 30px;
+  margin-top: 22px;
+  display: grid;
+}
+.report-field {
+  color: var(--ink);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 62px;
+  font-size: 0.875rem;
+  display: flex;
+}
+.report-field:after {
+  content: "";
+  border-bottom: 1px solid #9eaea8;
+  height: 1px;
+  display: block;
+}
+.report-footer {
+  font-size: 0.8rem;
+}
+.resource-example {
+  background: var(--soft);
+  border-left: 3px solid #789172;
+  margin-top: 28px;
+  padding: 20px 24px;
+}
+.resource-example h3 {
+  font-size: 1.15rem;
+}
+.resource-example p {
+  margin-top: 12px;
+}
+.invoice-checks {
+  gap: 24px;
+  max-width: 950px;
+  margin-inline: auto;
+  display: grid;
+}
+.invoice-check {
+  border: 1px solid var(--line);
+  break-inside: avoid;
+  background: #fff;
+  padding: 28px;
+}
+.invoice-check h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+.invoice-check label {
+  cursor: pointer;
+  align-items: flex-start;
+  gap: 15px;
+  min-height: 44px;
+  display: flex;
+}
+.invoice-check input {
+  accent-color: #45664b;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 5px;
+}
+.invoice-check p {
+  margin-top: 15px;
+}
+.invoice-check .check-evidence {
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+}
+.check-stop {
+  font-size: 0.9rem;
+}
+.resource-faq h2 {
+  margin-bottom: 25px;
+}
+.resource-source {
+  margin-top: 24px;
+  font-size: 0.875rem;
+}
+.resource-page a:not(.button) {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .report-template {
+    padding: 22px;
+  }
+  .report-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .resource-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .invoice-check {
+    padding: 21px;
+  }
+  .invoice-check h3 {
+    font-size: 1.15rem;
+  }
+  .resource-example {
+    padding: 18px;
+  }
+  .resource-small {
+    font-size: 0.85rem;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .resource-actions,
+  .resource-background,
+  .resource-related,
+  .resource-faq,
+  .resource-source {
+    display: none !important;
+  }
+  html,
+  body {
+    scroll-behavior: auto;
+    color: #000 !important;
+    background: #fff !important;
+    font-size: 10pt !important;
+  }
+  .resource-page .page-intro {
+    background: #fff;
+    border: 0;
+    padding: 0 0 12px;
+  }
+  .resource-page .page-intro .eyebrow {
+    display: none;
+  }
+  .resource-page .display-title {
+    font-size: 22pt;
+  }
+  .resource-page .intro-copy {
+    margin-top: 10px;
+    font-size: 10pt;
+  }
+  .resource-page .section {
+    padding: 16px 0;
+  }
+  .resource-page .mx-auto {
+    max-width: none;
+    padding: 0;
+  }
+  .report-template {
+    border: 0;
+    max-width: none;
+    padding: 0;
+  }
+  .report-template h2 {
+    font-size: 16pt;
+  }
+  .report-template h3 {
+    font-size: 12pt;
+  }
+  .report-template section {
+    break-inside: avoid;
+    margin-top: 18px;
+    padding-top: 15px;
+  }
+  .report-fields {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 24px;
+  }
+  .report-field {
+    gap: 12px;
+    min-height: 42px;
+    font-size: 9pt;
+  }
+  .invoice-check {
+    box-shadow: none;
+    padding: 12px;
+  }
+  .invoice-check h3 {
+    font-size: 13pt;
+  }
+  .invoice-check p {
+    font-size: 10pt;
+  }
+  .invoice-checks {
+    gap: 14px;
+  }
+  .resource-small,
+  .report-footer {
+    font-size: 9pt;
+  }
+}
+.resource-faq {
+  max-width: none;
+}
+.resource-faq .faq-list {
+  max-width: 900px;
+}

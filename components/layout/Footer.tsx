@@ -4,8 +4,8 @@ import Container from "@/components/ui/Container";
 import { site } from "@/lib/site";
 const groups = [
   { title: "The platform", links: [["Overview", "/platform"], ["Job management", "/solutions/job-management"], ["Quotations & invoicing", "/solutions/quotation-billing"], ["Pricing", "/pricing"], ["Asset management", "/solutions/asset-management"], ["Planned maintenance", "/solutions/planned-maintenance"], ["Mobile job sheets", "/solutions/mobile-job-sheets"], ["Monthly report template", "/resources/maintenance-report-template"]] },
-  { title: "Your industry", links: [["HVAC & electrical", "/industries/hvac-electrical"], ["Engineering maintenance", "/industries/engineering-maintenance"], ["MEP contractors", "/industries/mep-contractors"], ["Facilities management", "/industries/facility-management"]] },
-  { title: "Ovelah", links: [["Our story", "/about"], ["Customer story", "/customers"], ["Insights", "/blog"], ["Contact us", "/contact"], ["Joblogic alternative", "/alternatives/joblogic"], ["BigChange alternative", "/alternatives/bigchange"], ["Simpro alternative", "/alternatives/simpro"], ["ServiceM8 alternative", "/alternatives/servicem8"]] },
+  { title: "Your industry", links: [["HVAC & electrical", "/industries/hvac-electrical"], ["Refrigeration", "/industries/refrigeration"], ["Commercial catering", "/industries/commercial-catering"], ["Engineering maintenance", "/industries/engineering-maintenance"], ["MEP contractors", "/industries/mep-contractors"], ["Facilities management", "/industries/facility-management"]] },
+  { title: "Ovelah", links: [["Our story", "/about"], ["Customer story", "/customers"], ["Insights", "/blog"], ["Resources", "/resources"], ["Contact us", "/contact"], ["Joblogic alternative", "/alternatives/joblogic"], ["BigChange alternative", "/alternatives/bigchange"], ["Simpro alternative", "/alternatives/simpro"], ["ServiceM8 alternative", "/alternatives/servicem8"]] },
 ];
 export default function Footer() {
   return <footer className="site-footer">

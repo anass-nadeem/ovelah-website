@@ -33,7 +33,7 @@ export const industries: SectorPage[] = [
         "The office needs the completed job details before preparing the customer invoice."
       ]
     ],
-    "image": "/ui-locations.png",
+    "image": "/images/demo-sites.webp",
     "featureTitle": "Keep the site and the job together.",
     "features": [
       "Customer records connected to individual sites",
@@ -64,7 +64,7 @@ export const industries: SectorPage[] = [
         "The invoice is easier to prepare when the supporting job and quotation are close at hand."
       ]
     ],
-    "image": "/ui-jobs.png",
+    "image": "/images/demo-jobs.webp",
     "featureTitle": "Build a record the office can follow.",
     "features": [
       "Clients and sites organised separately",
@@ -95,7 +95,7 @@ export const industries: SectorPage[] = [
         "Expenses need to sit alongside the work and customer billing they relate to."
       ]
     ],
-    "image": "/ui-locations.png",
+    "image": "/images/demo-sites.webp",
     "featureTitle": "Organise the work around the location.",
     "features": [
       "One customer with multiple site records",
@@ -126,7 +126,7 @@ export const industries: SectorPage[] = [
         "The office needs a consistent record of what has been invoiced and what remains outstanding."
       ]
     ],
-    "image": "/ui-quotes_1.png",
+    "image": "/images/demo-quotation.webp",
     "featureTitle": "A practical foundation for job and cost control.",
     "features": [
       "Jobs connected to the right customer and site",
@@ -159,7 +159,7 @@ export const solutions: SectorPage[] = [
         "The quotation and invoice should relate to the work, rather than becoming separate admin tasks."
       ]
     ],
-    "image": "/ui-jobs.png",
+    "image": "/images/demo-jobs.webp",
     "featureTitle": "From the request to the commercial handover.",
     "features": [
       "Create a job against a client and site",
@@ -190,7 +190,7 @@ export const solutions: SectorPage[] = [
         "Customer billing and balances need to be visible alongside the job history."
       ]
     ],
-    "image": "/ui-quotes_1.png",
+    "image": "/images/demo-quotation.webp",
     "featureTitle": "A clearer path from quotation to invoice.",
     "features": [
       "Prepare quotations against job requirements",

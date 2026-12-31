@@ -2,11 +2,11 @@
 import { useRef, useState } from "react";
 import { ProductScreenshot } from "@/components/ui/Marketing";
 const steps = [
-  { id: "clients", title: "Clients", desc: "Start with the customer relationship.", detail: "Keep company and contact records together, so the office has a consistent starting point for every job.", img: "/ui-clients.png" },
-  { id: "sites", title: "Sites", desc: "Give every job the right location.", detail: "Connect the client to each service location and keep site information with the work it belongs to.", img: "/ui-locations.png" },
-  { id: "jobs", title: "Jobs", desc: "Keep the requirements in one record.", detail: "Record the work to be done and follow the job from the original request towards completion.", img: "/ui-jobs.png" },
-  { id: "quotations", title: "Quotations", desc: "Build the quotation around the job.", detail: "Bring labour and materials into the estimate without losing the site and customer context.", img: "/ui-quotes_1.png" },
-  { id: "invoices", title: "Invoices", desc: "Keep completed work connected to billing.", detail: "Move the commercial details into an invoice and keep sight of the outstanding balance.", img: "/ui-invoice.png" },
+  { id: "clients", title: "Clients", desc: "Start with the customer relationship.", detail: "Keep company and contact records together, so the office has a consistent starting point for every job.", img: "/images/demo-clients.webp" },
+  { id: "sites", title: "Sites", desc: "Give every job the right location.", detail: "Connect the client to each service location and keep site information with the work it belongs to.", img: "/images/demo-sites.webp" },
+  { id: "jobs", title: "Jobs", desc: "Keep the requirements in one record.", detail: "Record the work to be done and follow the job from the original request towards completion.", img: "/images/demo-jobs.webp" },
+  { id: "quotations", title: "Quotations", desc: "Build the quotation around the job.", detail: "Bring labour and materials into the estimate without losing the site and customer context.", img: "/images/demo-quotation.webp" },
+  { id: "invoices", title: "Invoices", desc: "Keep completed work connected to billing.", detail: "Move the commercial details into an invoice and keep sight of the outstanding balance.", img: "/images/demo-invoice.webp" },
 ];
 export default function WorkflowStepper() {
   const [active, setActive] = useState(0);

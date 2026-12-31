@@ -44,10 +44,10 @@ export function ProductScreenshot({ src, alt, priority = false }: {
     <div className="window-bar">
       <span className="window-mark" aria-hidden="true">O</span>
       <span>Ovelah / Workspace</span>
-      <span className="window-private">Product preview</span>
+      <span className="window-private">Fictional demo records</span>
     </div>
     <div className="screenshot-body">
-      <Image src={src} alt={alt} width={1440} height={900} sizes="(max-width: 768px) 100vw, 1100px" priority={priority} className="product-screenshot" />
+      <Image src={src} alt={`Illustrative layout with fictional records: ${alt}`} width={1440} height={900} sizes="(max-width: 768px) 100vw, 1100px" priority={priority} className="product-screenshot" />
     </div>
   </div>;
 }

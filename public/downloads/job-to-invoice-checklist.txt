@@ -1,0 +1,56 @@
+JOB-TO-INVOICE CHECKLIST FOR SERVICE CONTRACTORS
+Ovelah | ovelah.com/resources/job-to-invoice-checklist
+Free to copy and adapt. Use your existing finance controls and accountant advice. This operational checklist does not determine tax treatment or replace invoice requirements.
+Job reference: __________________  Reviewer: __________________  Date: __________________
+
+[ ] 1. Confirm who instructed the work
+Match the customer record to the instructing and billing business. Check the site and the customer's instruction or PO reference where one is required.
+Evidence to look for: Customer, service location and instruction reference agree.
+Pause if: The site contact is known, but the billing entity or instruction is unclear.
+Review notes: ____________________________________________________________
+
+[ ] 2. Match the work to the agreed scope
+Compare the job requirements with the accepted quotation or other instruction. Separate recommendations, unapproved changes and future visits from work already authorised.
+Evidence to look for: The office can identify the instruction covering each chargeable part of the work.
+Pause if: A proposed repair or variation is being treated as approved merely because it was quoted.
+Review notes: ____________________________________________________________
+
+[ ] 3. Reconcile the visit record
+Read the job sheet or service report. Check the visit date, equipment reference, work completed, limitations and outstanding actions. Ask the responsible person to resolve unclear descriptions.
+Evidence to look for: The report explains what happened at the correct site and what remains open.
+Pause if: The report only says ‘done’, or a return visit is still needed for the work being billed.
+Review notes: ____________________________________________________________
+
+[ ] 4. Check labour, materials and expenses
+Reconcile the recorded time, materials and agreed expenses with the completed scope. Investigate differences from the quotation through your established authorisation process.
+Evidence to look for: The proposed charges have supporting records and any differences have been reviewed.
+Pause if: Unexplained extra time, duplicate parts or unrelated expenses remain in the calculation.
+Review notes: ____________________________________________________________
+
+[ ] 5. Prepare the invoice with your normal finance checks
+Use the correct customer details, invoice reference, dates, description and payment arrangements. Apply the invoice and tax requirements relevant to your business with your accountant's advice.
+Evidence to look for: The invoice can be traced to the job and instruction, and the finance review is complete.
+Pause if: The invoice assumes a tax treatment, charge or required field that has not been confirmed.
+Review notes: ____________________________________________________________
+
+[ ] 6. Check for previous billing
+Compare the proposed invoice with existing invoices and customer balances. Make sure the same authorised work has not already been charged, including through an earlier partial bill.
+Evidence to look for: Previously billed work and the current billing scope have been reconciled.
+Pause if: The office cannot explain whether a previous invoice covered this attendance.
+Review notes: ____________________________________________________________
+
+[ ] 7. Send the right documents to the right people
+Give the service contact the agreed operational handover and accounts the commercial document. Include only the supporting information required and use your approved delivery process.
+Evidence to look for: The destination, document versions and sent references are recorded in your normal process.
+Pause if: The recipient or attachment contains another customer's information.
+Review notes: ____________________________________________________________
+
+[ ] 8. Leave an accountable next step
+Keep outstanding recommendations, query ownership and payment follow-up visible. Retain records under your documented retention process rather than assuming that sending an invoice closes every action.
+Evidence to look for: The office knows who owns each remaining action and where the supporting records are kept.
+Pause if: An unresolved customer question or further-work recommendation has no owner.
+Review notes: ____________________________________________________________
+
+Related service report template: https://ovelah.com/resources/service-report-template
+Invoice requirements: https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include
+No automated approval, invoice-readiness or accounting-transfer feature is implied.
